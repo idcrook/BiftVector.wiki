@@ -16,7 +16,6 @@
 print(bv)                                      
 let d = bv.description                         
 led dd = bv.debugDescription                   
-let i = Int(bv)  // may return an array of Ints
 ```
 
 ## Accessing and setting bits / slices
