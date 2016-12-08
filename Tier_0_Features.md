@@ -8,7 +8,6 @@
  BiftVector(intVal: 8675309, size: 24)                  
  BiftVector(textString: "hello")                        
  BiftVector(hexString: "decafBAD")                      
- bv2 = b1.copy()                                        
 ```
 
 ## Display
