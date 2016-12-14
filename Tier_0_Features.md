@@ -25,5 +25,5 @@ let bit_1_or_0 = bv[M]
 //let sliceBv = bv[M:N]                  
 for bit in biftvec { print ("\(bit)") }
 let bvSlice = biftvec[2..<32]
-print ("Size of bvSlice = \(bvSlice.length)")
+print ("Size of bvSlice = \(bvSlice.count)")
 ```
