@@ -1,7 +1,5 @@
 # API Documentation
 
-plan is to investigate/deploy `jazzy` for API documentation
+Full documentation lives at [GitHub project page](http://idcrook.github.io/BiftVector/) for [BiftVector](http://idcrook.github.io/BiftVector/master/Structs/BiftVector.html)
 
-https://github.com/realm/jazzy
-
-This page will be updated when that is ready
+Check the [Source Code](https://github.com/idcrook/BiftVector/tree/master/Sources) or [Tests](https://github.com/idcrook/BiftVector/tree/master/Tests/BiftVectorTests) in the repository for additional insight.
